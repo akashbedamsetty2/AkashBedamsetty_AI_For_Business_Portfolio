@@ -1,8 +1,13 @@
 # AkashBedamsetty_AI_For_Business_Portfolio
+
 Applied AI Solutions for Business and Technology<br>
+
 Akash Bedamsetty<br>
+
 Applied AI for Business Learning Portfolio – Hands-On Projects<br>
+
 Reflection section<br>
+
 What I Learned Across All Modules<br>
 Across all modules, I have developed a deep, end-to-end understanding of the machine learning pipeline. I learned how to approach a raw dataset systematically, starting from exploratory data analysis (EDA) and handling missing values, to engineering robust features, training multiple candidate models, and finally fine-tuning hyperparameter spaces. Moving from regression to classification (Chapter 3), Support Vector Machines (Chapter 5), Decision Trees (Chapter 6), Dimensionality Reduction (Chapter 8), Artificial Neural Networks (Chapter 10), and Natural Language Processing (Chapter 16) has shown me that different types of problems require distinct modeling architectures, evaluation metrics, and optimization strategies.<br>
 
@@ -26,4 +31,4 @@ Project 5 Chapter 8: Dimensionality Reduction<br>
 Project 6 Chapter 10: Artificial Neural Networks<br>
 Project 7 Chapter 16: Natural Language Processing<br>
 Link to the Project Notebooks:<br> 
-https://drive.google.com/drive/folders/1ZLEUd3HTmPG3WCnZ7hpkszbLLJtiQQp1?usp=sharing
+https://drive.google.com/drive/folders/1ZLEUd3HTmPG3WCnZ7hpkszbLLJtiQQp1?usp=sharing<br>
